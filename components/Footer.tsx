@@ -16,38 +16,19 @@ export default function Footer() {
       <div className="h-[3px] w-full bg-gradient-to-r from-transparent via-[var(--accent-color)] to-transparent" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-8">
-        {/* Main grid — 4 cols on desktop */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        {/* Main grid — 3 cols on desktop */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
 
           {/* Col 1 — Brand */}
-          <div className="lg:col-span-1">
+          <div className="md:col-span-2 lg:col-span-4 max-w-sm">
             <span className="text-xl font-extrabold tracking-tight block mb-3">VAGSTECH</span>
             <p className="text-white/50 text-sm leading-relaxed">
               A Hyderabad-based studio building games, web apps, and e-commerce platforms that people actually use.
             </p>
           </div>
 
-          {/* Col 2 — Map */}
-          <div className="lg:col-span-1">
-            <p className="text-[10px] font-semibold tracking-widest uppercase text-[var(--accent-color)] mb-3">
-              Our Location
-            </p>
-            <div className="rounded-xl overflow-hidden border border-white/10 shadow-lg">
-              <iframe
-                src="https://maps.google.com/maps?q=8-2-611/10+Road+No+10+Banjara+Hills+Hyderabad+Telangana+500034&output=embed&z=15"
-                width="100%"
-                height="170"
-                style={{ border: 0, display: "block" }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="VAGSTECH Office Location"
-              />
-            </div>
-          </div>
-
-          {/* Col 3 — Contact */}
-          <div>
+          {/* Col 2 — Contact */}
+          <div className="lg:col-span-3 lg:col-start-7">
             <p className="text-[10px] font-semibold tracking-widest uppercase text-[var(--accent-color)] mb-4">
               Contact
             </p>
@@ -96,8 +77,8 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Col 4 — Quick Links */}
-          <div>
+          {/* Col 3 — Quick Links */}
+          <div className="lg:col-span-3">
             <p className="text-[10px] font-semibold tracking-widest uppercase text-[var(--accent-color)] mb-4">
               Quick Links
             </p>
@@ -117,7 +98,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="mt-12 pt-6 border-t border-white/8 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-white/30 text-xs">
             &copy; {new Date().getFullYear()} VAGSTECH IT Services. All rights reserved.
           </p>
